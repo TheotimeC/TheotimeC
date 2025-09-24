@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Théotime, currently working as an **AI Engineer** at *Euro-Information*.  <br>🚀 Exploring the exciting field of **Agentic AI** and its applications.  <br><br>- 🔭 Interested in AI, software engineering, and scalable architectures.  <br>- 🌱 Always learning and experimenting with new technologies.  <br>- 💬 Ask me about AI, automation, or building efficient workflows.  <br>- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/theotimecolinet) <br>- ⚡ Fun fact: I enjoy mixing tech, entrepreneurship, and fitness challenges.  
+I'm Théotime, currently working as an **AI Engineer** at *Euro-Information*.  <br>🚀 Exploring the exciting field of **Agentic AI** and its applications.  <br><br>- 🔭 Interested in AI, software engineering, and scalable architectures.  <br>- 🌱 Always learning and experimenting with new technologies.  <br>- 💬 Ask me about AI, automation, or building efficient workflows.  <br>- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/theotime-colinet) <br>- ⚡ Fun fact: I enjoy mixing tech, entrepreneurship, and fitness challenges.  
 
 
 # 💻 Tech Stack:
